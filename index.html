@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Steven Soricillo - Business Development Professional</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loading" class="loading-screen">
+    <div class="spinner"></div>
+    <p>Loading profile from Airtable...</p>
+  </div>
+
+  <!-- Profile Container -->
+  <div id="profile" class="container hidden">
+
+    <header class="header">
+      <img id="photo" src="" alt="Profile Photo" class="photo" />
+      <div class="header-info">
+        <h1 id="name">Steven Soricillo</h1>
+        <h2 id="title">Business Development Professional</h2>
+        <div id="contact" class="contact-info"></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <h3>Professional Summary</h3>
+      <p id="summary"></p>
+    </section>
+
+    <section class="section">
+      <h3>Areas of Expertise</h3>
+      <div id="skills" class="skills-container"></div>
+    </section>
+
+    <section class="section">
+      <h3>Professional Experience</h3>
+      <div id="experience" class="experience-list"></div>
+    </section>
+
+    <section class="section">
+      <h3>Education & Certifications</h3>
+      <div id="education" class="education-list"></div>
+    </section>
+
+    <section class="section">
+      <h3>Key Achievements</h3>
+      <ul id="projects" class="achievements"></ul>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

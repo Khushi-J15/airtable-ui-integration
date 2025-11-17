@@ -1,0 +1,173 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f9fafb;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.header {
+  background: linear-gradient(135deg, #059669, #10b981);
+  color: white;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .header {
+    flex-direction: row;
+    text-align: left;
+    padding: 50px;
+  }
+}
+
+.photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 6px solid white;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.header-info h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.header-info h2 {
+  font-size: 1.4rem;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+.contact-info {
+  margin-top: 16px;
+  font-size: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.contact-info span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.section {
+  padding: 40px 30px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.section:last-child { border-bottom: none; }
+
+.section h3 {
+  font-size: 1.5rem;
+  color: #059669;
+  margin-bottom: 20px;
+  padding-bottom: 8px;
+  border-bottom: 3px solid #d1fae5;
+  display: inline-block;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  background: #ecfdf5;
+  color: #065f46;
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid #a7f3d0;
+}
+
+.experience-item, .education-item {
+  margin-bottom: 30px;
+}
+
+.experience-item h4 {
+  font-size: 1.25rem;
+  color: #059669;
+  margin-bottom: 6px;
+}
+
+.experience-item .company {
+  font-weight: 600;
+  color: #374151;
+}
+
+.experience-item .dates {
+  color: #6b7280;
+  font-size: 0.95rem;
+  float: right;
+}
+
+.experience-item ul {
+  margin-top: 12px;
+  padding-left: 20px;
+  color: #4b5563;
+}
+
+.experience-item ul li {
+  margin-bottom: 6px;
+}
+
+.achievements {
+  padding-left: 20px;
+  color: #4b5563;
+}
+
+.achievements li {
+  margin-bottom: 10px;
+}
+
+/* Loading */
+.loading-screen {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: #f3f4f6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: #374151;
+  z-index: 9999;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #e5e7eb;
+  border-top: 5px solid #059669;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.hidden { display: none !important; }
